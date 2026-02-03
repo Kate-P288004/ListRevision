@@ -1,0 +1,55 @@
+﻿<Window x:Class="ListRevision.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="List Revision" Height="450" Width="800">
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <GradientStop Color="Black" Offset="0"/>
+                <GradientStop Color="#FFF9AEF9" Offset="0.429"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="9*"/>
+            <ColumnDefinition Width="71*"/>
+        </Grid.ColumnDefinitions>
+        <ListBox x:Name="lstStudents"
+                 HorizontalAlignment="Left" Height="350" Margin="65,29,0,0"
+                 VerticalAlignment="Top" Width="195" Grid.ColumnSpan="2" Background="#FFF7E6E6"/>
+
+        <TextBox x:Name="txtStudentName"
+                 HorizontalAlignment="Left" Height="25" Margin="250,69,0,0"
+                 VerticalAlignment="Top" Width="234" Grid.Column="1"/>
+
+        <Button x:Name="btnAddStudent"
+                Content="ADD STUDENT" HorizontalAlignment="Left" Height="30"
+                Margin="245,184,0,0" VerticalAlignment="Top" Width="110"
+                Click="btnAddStudent_Click" Grid.Column="1" FontFamily="Segoe UI Black" Foreground="#FF3133B3"/>
+
+        <Button x:Name="btnShowList"
+                Content="SHOW LIST" HorizontalAlignment="Left" Height="30"
+                Margin="310,124,0,0" VerticalAlignment="Top" Width="110"
+                Click="btnShowList_Click" Grid.Column="1" FontWeight="Bold" FontFamily="Arial Black" BorderBrush="#FF5D4786" Foreground="#FFEC4343"/>
+
+        <Button x:Name="btnSortAZ"
+                Content="SORT A-Z" HorizontalAlignment="Left" Height="30"
+                Margin="245,234,0,0" VerticalAlignment="Top" Width="110"
+                Click="btnSortAZ_Click" Grid.Column="1" FontFamily="Segoe UI Black" Foreground="#FF65863F"/>
+
+        <Button x:Name="btnSortZA"
+                Content="SORT Z-A" HorizontalAlignment="Left" Height="30"
+                Margin="385,234,0,0" VerticalAlignment="Top" Width="110"
+                Click="btnSortZA_Click" Grid.Column="1" FontFamily="Segoe UI Black" Foreground="#FF2153ED"/>
+
+        <Button x:Name="btnRemoveStudent"
+                Content="REMOVE" HorizontalAlignment="Left" Height="30"
+                Margin="385,184,0,0" VerticalAlignment="Top" Width="110"
+                Click="btnRemoveStudent_Click" Grid.Column="1" FontFamily="Segoe UI Black" Foreground="#FFBD1A5D"/>
+        <Label Content="Add or Remove Student" HorizontalAlignment="Left" Margin="286,29,0,0" VerticalAlignment="Top" Width="174" Height="26" Grid.Column="1" FontSize="14" FontWeight="Bold" Foreground="#FFCAC3C3"/>
+    </Grid>
+</Window>
+
+    
